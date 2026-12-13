@@ -1,10 +1,16 @@
+
+# Node.js dependencies
 node_modules/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Log files
 *.log
 
-# Database backup and dump files
+# Database backups and dumps
 *.bak
 *.dump
 *.dmp
@@ -14,3 +20,10 @@ node_modules/
 *dump*.sql
 backups/
 dumps/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
