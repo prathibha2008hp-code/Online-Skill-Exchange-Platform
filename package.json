@@ -1,0 +1,19 @@
+{
+  "name": "skill_exchange_platform",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "db:test": "node scripts/test-db-connection.js",
+    "db:verify": "node scripts/verify-database.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.26.6"
+  }
+}
