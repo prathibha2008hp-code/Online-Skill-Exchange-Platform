@@ -1,4 +1,29 @@
+
+# Node.js dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Database backups and dumps
+*.bak
+*.dump
+*.dmp
+*.sql.gz
+*.sql.zip
+*backup*.sql
+*dump*.sql
+backups/
+dumps/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# VS Code settings
 .vscode/
-*.log
