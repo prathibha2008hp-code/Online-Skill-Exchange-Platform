@@ -1,5 +1,4 @@
-
-# Node.js dependencies
+﻿# Node.js dependencies
 node_modules/
 
 # Environment variables and secrets
@@ -20,6 +19,28 @@ node_modules/
 *dump*.sql
 backups/
 dumps/
+
+# SQLite and local database files
+*.db
+*.sqlite
+*.sqlite3
+backend/instance/*.db
+backend/instance/*.sqlite*
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
 
 # Operating system files
 .DS_Store
